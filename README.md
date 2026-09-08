@@ -4,8 +4,6 @@
 
 [![Hits](https://hits.sh/github.com/mshuun.svg?label=Views&color=007ec6)](https://hits.sh/github.com/mshuun/)
 
-- 🌱 I'm currently learning **Algorithm and Security**
-
 - **shmo1019@gmail.com**
 - **shmo1019@pusan.ac.kr**
 
