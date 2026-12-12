@@ -1,6 +1,6 @@
 # Hello! 👋
 
-### AI Major, CSE @ PNU | Sophomore
+### AI Major, CSE @ PNU
 
 [![Hits](https://hits.sh/github.com/mshuun.svg?label=Views&color=007ec6)](https://hits.sh/github.com/mshuun/)
 
